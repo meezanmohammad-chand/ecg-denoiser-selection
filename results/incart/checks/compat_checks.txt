@@ -1,0 +1,10 @@
+MIT-BIH DS2: 3960 segments, 22 records, scored beats {'N': 41305, 'S': 1713, 'V': 2993, 'F': 361}, annotated beats in segments 49555
+  segment SD (mV) median 0.292 IQR 0.221-0.398
+  |annotation - local abs max| (ms): median 2.8, 90th pct 2.8, >50 ms 0.7 %
+  RR pre (s) median 0.756
+INCART: 13500 segments, 75 records, scored beats {'N': 143675, 'S': 1831, 'V': 18701, 'F': 202}, annotated beats in segments 175900
+  segment SD (mV) median 0.311 IQR 0.217-0.536
+  |annotation - local abs max| (ms): median 5.6, 90th pct 22.2, >50 ms 1.1 %
+  RR pre (s) median 0.731
+INCART annotation symbols: {np.str_('N'): 150410, np.str_('V'): 20013, np.str_('R'): 3174, np.str_('A'): 1944, np.str_('F'): 219, np.str_('j'): 92, np.str_('n'): 32, np.str_('S'): 16, np.str_('+'): 12, np.str_('Q'): 6, np.str_('B'): 1}
+beat symbols not classified (not in AAMI map, kept as beats for R-peak): {np.str_('Q'): 6, np.str_('n'): 32, np.str_('B'): 1}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code, trained models and summary results for: Selecting electrocardiogram denoisers by signal-to-noise ratio: consequences for R-peak detection and beat classification"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Chand
+    given-names: "Meezan Mohammad"
+    affiliation: "Department of Computer Science, Ala-Too International University, Bishkek, Kyrgyzstan"
+    orcid: "https://orcid.org/0009-0002-6701-6368"
+abstract: >-
+  Benchmark code for eight ECG denoisers (four conventional filters and two deep architectures, each trained under two
+  noise regimes), scored with signal-level metrics and with two downstream tasks, R-peak detection and AAMI beat
+  classification, on the MIT-BIH Arrhythmia Database and, as an external test set, the INCART database.
+keywords:
+  - ECG denoising
+  - R-peak detection
+  - AAMI beat classification
+  - signal-to-noise ratio
+  - benchmark
+  - external validation

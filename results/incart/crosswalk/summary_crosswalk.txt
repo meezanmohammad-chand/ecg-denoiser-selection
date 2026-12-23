@@ -1,0 +1,43 @@
+gate: 224 frozen winner rows reproduced (max |dev| 0.00e+00)
+Random forest (clean DS1)  SNR_imp_dB Beat_macroF1 mismatch 13/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  9 | {'mismatch, no detectable change': 12, 'agree': 3, 'mismatch, SNR winner still helps': 1}
+Random forest (clean DS1)  SNR_imp_dB Beat_F1_V    mismatch  7/16 | sel. loss Holm (frozen)  1 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  8 | {'mismatch, no detectable change': 7, 'agree': 9}
+R-peak detector            SNR_imp_dB Rpeak_F1     mismatch 15/16 | sel. loss Holm (frozen)  8 | SNR winner < no denoising (Holm) 12 | < clean (Holm) 16 | {'mismatch, no detectable change': 3, 'mismatch, SNR winner degrades': 12, 'agree': 1}
+Random forest (clean DS1)  PRD_%      Beat_macroF1 mismatch 13/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  9 | {'mismatch, no detectable change': 12, 'agree': 3, 'mismatch, SNR winner still helps': 1}
+Random forest (clean DS1)  PRD_%      Beat_F1_V    mismatch 10/16 | sel. loss Holm (frozen)  1 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  6 | {'mismatch, no detectable change': 10, 'agree': 6}
+R-peak detector            PRD_%      Rpeak_F1     mismatch 15/16 | sel. loss Holm (frozen) 12 | SNR winner < no denoising (Holm) 12 | < clean (Holm) 16 | {'mismatch, no detectable change': 3, 'mismatch, SNR winner degrades': 12, 'agree': 1}
+1D-CNN (clean DS1)         SNR_imp_dB Beat_macroF1 mismatch  7/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm) 16 | {'mismatch, no detectable change': 7, 'agree': 9}
+1D-CNN (clean DS1)         SNR_imp_dB Beat_F1_V    mismatch  8/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm) 14 | {'mismatch, no detectable change': 8, 'agree': 8}
+1D-CNN (clean DS1)         PRD_%      Beat_macroF1 mismatch 10/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  2 | < clean (Holm) 16 | {'mismatch, no detectable change': 8, 'mismatch, SNR winner degrades': 2, 'agree': 6}
+1D-CNN (clean DS1)         PRD_%      Beat_F1_V    mismatch 11/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm) 15 | {'mismatch, no detectable change': 11, 'agree': 5}
+1D-CNN (denoised DS1)      SNR_imp_dB Beat_macroF1 mismatch 13/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  1 | {'agree': 3, 'mismatch, no detectable change': 13}
+1D-CNN (denoised DS1)      SNR_imp_dB Beat_F1_V    mismatch 15/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  5 | {'agree': 1, 'mismatch, no detectable change': 14, 'mismatch, SNR winner still helps': 1}
+1D-CNN (denoised DS1)      PRD_%      Beat_macroF1 mismatch 13/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  1 | {'agree': 3, 'mismatch, no detectable change': 13}
+1D-CNN (denoised DS1)      PRD_%      Beat_F1_V    mismatch 15/16 | sel. loss Holm (frozen)  0 | SNR winner < no denoising (Holm)  0 | < clean (Holm)  5 | {'agree': 1, 'mismatch, no detectable change': 14, 'mismatch, SNR winner still helps': 1}
+pooled Random forest (clean DS1)  SNR_imp_dB Beat_macroF1 net effect vs no denoising   +0.0184 [+0.0050, +0.0362] p=0.0132
+pooled Random forest (clean DS1)  SNR_imp_dB Beat_macroF1 gap to clean input           -0.0431 [-0.0623, -0.0195] p=0.0004
+pooled Random forest (clean DS1)  SNR_imp_dB Beat_F1_V    net effect vs no denoising   +0.0127 [-0.0205, +0.0342] p=0.3487
+pooled Random forest (clean DS1)  SNR_imp_dB Beat_F1_V    gap to clean input           -0.0380 [-0.0631, -0.0214] p=0.0004
+pooled R-peak detector            SNR_imp_dB Rpeak_F1     net effect vs no denoising   -0.0210 [-0.0393, -0.0063] p=0.0024
+pooled R-peak detector            SNR_imp_dB Rpeak_F1     gap to clean input           -0.0549 [-0.0759, -0.0370] p=0.0004
+pooled Random forest (clean DS1)  PRD_%      Beat_macroF1 net effect vs no denoising   +0.0145 [+0.0001, +0.0359] p=0.0484
+pooled Random forest (clean DS1)  PRD_%      Beat_macroF1 gap to clean input           -0.0470 [-0.0677, -0.0206] p=0.0008
+pooled Random forest (clean DS1)  PRD_%      Beat_F1_V    net effect vs no denoising   +0.0114 [-0.0263, +0.0360] p=0.4303
+pooled Random forest (clean DS1)  PRD_%      Beat_F1_V    gap to clean input           -0.0393 [-0.0682, -0.0198] p=0.0004
+pooled R-peak detector            PRD_%      Rpeak_F1     net effect vs no denoising   -0.0260 [-0.0473, -0.0090] p=0.0004
+pooled R-peak detector            PRD_%      Rpeak_F1     gap to clean input           -0.0600 [-0.0838, -0.0393] p=0.0004
+pooled 1D-CNN (clean DS1)         SNR_imp_dB Beat_macroF1 net effect vs no denoising   -0.0168 [-0.0352, +0.0015] p=0.0736
+pooled 1D-CNN (clean DS1)         SNR_imp_dB Beat_macroF1 gap to clean input           -0.0530 [-0.0780, -0.0301] p=0.0004
+pooled 1D-CNN (clean DS1)         SNR_imp_dB Beat_F1_V    net effect vs no denoising   +0.0074 [-0.0436, +0.0511] p=0.7319
+pooled 1D-CNN (clean DS1)         SNR_imp_dB Beat_F1_V    gap to clean input           -0.1151 [-0.1666, -0.0696] p=0.0004
+pooled 1D-CNN (clean DS1)         PRD_%      Beat_macroF1 net effect vs no denoising   -0.0209 [-0.0408, -0.0012] p=0.0412
+pooled 1D-CNN (clean DS1)         PRD_%      Beat_macroF1 gap to clean input           -0.0572 [-0.0829, -0.0331] p=0.0004
+pooled 1D-CNN (clean DS1)         PRD_%      Beat_F1_V    net effect vs no denoising   -0.0001 [-0.0532, +0.0459] p=0.9654
+pooled 1D-CNN (clean DS1)         PRD_%      Beat_F1_V    gap to clean input           -0.1227 [-0.1776, -0.0748] p=0.0004
+pooled 1D-CNN (denoised DS1)      SNR_imp_dB Beat_macroF1 net effect vs no denoising   +0.0133 [-0.0172, +0.0487] p=0.4307
+pooled 1D-CNN (denoised DS1)      SNR_imp_dB Beat_macroF1 gap to clean input           -0.0229 [-0.0516, +0.0065] p=0.1224
+pooled 1D-CNN (denoised DS1)      SNR_imp_dB Beat_F1_V    net effect vs no denoising   +0.0191 [-0.0446, +0.0750] p=0.4947
+pooled 1D-CNN (denoised DS1)      SNR_imp_dB Beat_F1_V    gap to clean input           -0.1035 [-0.1605, -0.0441] p=0.0032
+pooled 1D-CNN (denoised DS1)      PRD_%      Beat_macroF1 net effect vs no denoising   +0.0091 [-0.0240, +0.0465] p=0.6215
+pooled 1D-CNN (denoised DS1)      PRD_%      Beat_macroF1 gap to clean input           -0.0272 [-0.0583, +0.0049] p=0.1100
+pooled 1D-CNN (denoised DS1)      PRD_%      Beat_F1_V    net effect vs no denoising   +0.0134 [-0.0552, +0.0741] p=0.6415
+pooled 1D-CNN (denoised DS1)      PRD_%      Beat_F1_V    gap to clean input           -0.1091 [-0.1737, -0.0434] p=0.0036

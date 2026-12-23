@@ -1,0 +1,33 @@
+task_metric,noise,input_SNR_dB,signal_winner,rf_task_winner,cnn_task_winner,same_task_winner_rf_cnn,rf_same_winner,cnn_same_winner,rf_loss,cnn_loss,rf_sig_holm_principal,cnn_sig_holm_principal,kendall_tau_rf_vs_cnn_ranking
+Beat_macroF1,BW,-6,Median + low-pass,CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,False,False,0.01215888834474943,0.027201340303462607,False,False,-0.2857142857142857
+Beat_macroF1,BW,0,CNN-DAE [unseen_em],IIR band-pass,"Wavelet (db4, soft)",False,False,False,0.006097745145209221,0.019264799828165202,False,False,-0.14285714285714285
+Beat_macroF1,BW,6,"Wavelet (db4, soft)",IIR band-pass,"Wavelet (db4, soft)",False,False,True,0.004388301417467488,0.0,False,False,-0.21428571428571427
+Beat_macroF1,BW,12,"Wavelet (db4, soft)",IIR band-pass,"Wavelet (db4, soft)",False,False,True,0.005796533756979527,0.0,False,False,-0.07142857142857142
+Beat_macroF1,MA,-6,CNN-DAE [unseen_em],CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,True,False,0.0,0.009444178828991567,False,False,0.0
+Beat_macroF1,MA,0,CNN-DAE [unseen_em],CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,True,False,0.0,0.01708520798798857,False,False,0.14285714285714285
+Beat_macroF1,MA,6,U-Net 1D [unseen_em],CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,False,False,0.01742227343042424,0.01980527460683118,False,False,-0.07142857142857142
+Beat_macroF1,MA,12,"Wavelet (db4, soft)",CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,False,True,0.0034971605503570924,0.0,False,False,-0.07142857142857142
+Beat_macroF1,EM,-6,U-Net 1D [seen],U-Net 1D [seen],U-Net 1D [seen],True,True,True,0.0,0.0,False,False,0.5714285714285714
+Beat_macroF1,EM,0,U-Net 1D [seen],CNN-DAE [seen],U-Net 1D [seen],False,False,True,0.011367535919361293,0.0,False,False,0.4999999999999999
+Beat_macroF1,EM,6,U-Net 1D [seen],CNN-DAE [unseen_em],U-Net 1D [seen],False,False,True,0.01968987656789778,0.0,False,False,0.07142857142857142
+Beat_macroF1,EM,12,U-Net 1D [seen],CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,False,False,0.042066652018558304,0.007967139578191729,False,False,-0.21428571428571427
+Beat_macroF1,Mixed,-6,U-Net 1D [seen],CNN-DAE [seen],U-Net 1D [seen],False,False,True,0.0003932665193038809,0.0,False,False,0.07142857142857142
+Beat_macroF1,Mixed,0,U-Net 1D [seen],CNN-DAE [seen],U-Net 1D [seen],False,False,True,0.015072127856876838,0.0,False,False,0.14285714285714285
+Beat_macroF1,Mixed,6,U-Net 1D [seen],CNN-DAE [unseen_em],"Wavelet (db4, soft)",False,False,False,0.0361368413150539,0.006942112921843657,False,False,-0.2857142857142857
+Beat_macroF1,Mixed,12,"Wavelet (db4, soft)",IIR band-pass,"Wavelet (db4, soft)",False,False,True,0.00460022259733206,0.0,False,False,-0.14285714285714285
+Beat_F1_V,BW,-6,Median + low-pass,FIR band-pass,FIR band-pass,True,False,False,0.03755043524444135,0.006161709829635709,True,False,0.3571428571428571
+Beat_F1_V,BW,0,CNN-DAE [unseen_em],FIR band-pass,FIR band-pass,True,False,False,0.011587207584120574,0.05351206266351749,False,False,0.5714285714285714
+Beat_F1_V,BW,6,"Wavelet (db4, soft)","Wavelet (db4, soft)","Wavelet (db4, soft)",True,True,True,0.0,0.0,False,False,0.4999999999999999
+Beat_F1_V,BW,12,"Wavelet (db4, soft)","Wavelet (db4, soft)","Wavelet (db4, soft)",True,True,True,0.0,0.0,False,False,0.6428571428571428
+Beat_F1_V,MA,-6,CNN-DAE [unseen_em],CNN-DAE [seen],CNN-DAE [seen],True,False,False,0.0036985371372489917,0.021358793888824112,False,False,0.21428571428571427
+Beat_F1_V,MA,0,CNN-DAE [unseen_em],U-Net 1D [unseen_em],CNN-DAE [seen],False,False,False,0.003876292289508143,0.028214629183168194,False,False,-0.07142857142857142
+Beat_F1_V,MA,6,U-Net 1D [unseen_em],"Wavelet (db4, soft)","Wavelet (db4, soft)",True,False,False,0.005898083704245827,0.030639742201938214,False,False,0.42857142857142855
+Beat_F1_V,MA,12,"Wavelet (db4, soft)","Wavelet (db4, soft)","Wavelet (db4, soft)",True,True,True,0.0,0.0,False,False,0.4999999999999999
+Beat_F1_V,EM,-6,U-Net 1D [seen],U-Net 1D [seen],U-Net 1D [seen],True,True,True,0.0,0.0,False,False,0.3571428571428571
+Beat_F1_V,EM,0,U-Net 1D [seen],U-Net 1D [seen],U-Net 1D [seen],True,True,True,0.0,0.0,False,False,0.5714285714285714
+Beat_F1_V,EM,6,U-Net 1D [seen],U-Net 1D [seen],U-Net 1D [seen],True,True,True,0.0,0.0,False,False,0.6428571428571428
+Beat_F1_V,EM,12,U-Net 1D [seen],"Wavelet (db4, soft)",CNN-DAE [seen],False,False,False,0.014724126833223772,0.004513337776124615,False,False,-0.07142857142857142
+Beat_F1_V,Mixed,-6,U-Net 1D [seen],U-Net 1D [seen],U-Net 1D [seen],True,True,True,0.0,0.0,False,False,0.5714285714285714
+Beat_F1_V,Mixed,0,U-Net 1D [seen],U-Net 1D [seen],CNN-DAE [seen],False,True,False,0.0,0.0015283432092944027,False,False,0.42857142857142855
+Beat_F1_V,Mixed,6,U-Net 1D [seen],"Wavelet (db4, soft)",CNN-DAE [seen],False,False,False,0.008918276413573567,0.0015382193578102887,False,False,0.14285714285714285
+Beat_F1_V,Mixed,12,"Wavelet (db4, soft)","Wavelet (db4, soft)","Wavelet (db4, soft)",True,True,True,0.0,0.0,False,False,0.4999999999999999

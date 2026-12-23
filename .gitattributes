@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# keep file contents byte-identical on every system, so that CHECKSUMS.md5 stays valid
+* -text

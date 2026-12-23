@@ -1,0 +1,154 @@
+[PASS] DS1 and DS2 share no record: DS1 22 records, DS2 22 records
+[PASS] DS1/DS2 match the de Chazal split in config.py
+[PASS] validation records are DS1 records: [106, 118, 205, 223]
+[PASS] no validation record in DS2
+[NOTE] records 201 (DS1) and 202 (DS2) are the same patient (WP1 audit); test statistics merge them into one cluster, and 201 is not a validation record. This is a property of the standard split, kept for comparability.
+[PASS] beat-level split is by whole record (no record on both sides)
+[INFO] training beats N/S/V/F = [35000, 715, 2533, 364], validation = [7731, 163, 1013, 25]
+[PASS] cnn_models_v1/cnn_seed2027_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v1/cnn_seed2027_log.json: checkpoint = best validation macro-F1 epoch: epoch 4 of 30, val macro-F1 0.6584
+[PASS] cnn_models_v1/cnn_seed2027_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v1/cnn_seed2028_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v1/cnn_seed2028_log.json: checkpoint = best validation macro-F1 epoch: epoch 12 of 30, val macro-F1 0.6147
+[PASS] cnn_models_v1/cnn_seed2028_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v1/cnn_seed2029_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v1/cnn_seed2029_log.json: checkpoint = best validation macro-F1 epoch: epoch 16 of 30, val macro-F1 0.5870
+[PASS] cnn_models_v1/cnn_seed2029_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v1/cnn_seed2030_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v1/cnn_seed2030_log.json: checkpoint = best validation macro-F1 epoch: epoch 9 of 30, val macro-F1 0.5711
+[PASS] cnn_models_v1/cnn_seed2030_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v1/cnn_seed2031_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v1/cnn_seed2031_log.json: checkpoint = best validation macro-F1 epoch: epoch 14 of 30, val macro-F1 0.6642
+[PASS] cnn_models_v1/cnn_seed2031_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v0/cnn_seed2027_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v0/cnn_seed2027_log.json: checkpoint = best validation macro-F1 epoch: epoch 4 of 12, val macro-F1 0.6546
+[PASS] cnn_models_v0/cnn_seed2027_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v0/cnn_seed2028_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v0/cnn_seed2028_log.json: checkpoint = best validation macro-F1 epoch: epoch 12 of 20, val macro-F1 0.6483
+[PASS] cnn_models_v0/cnn_seed2028_log.json: validation records stored in checkpoint
+[PASS] cnn_models_v0/cnn_seed2029_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_v0/cnn_seed2029_log.json: checkpoint = best validation macro-F1 epoch: epoch 8 of 16, val macro-F1 0.5926
+[PASS] cnn_models_v0/cnn_seed2029_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_dae_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_dae_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 23 of 30, val macro-F1 0.6026
+[PASS] cnn_models_matched/cnn_seed2027_dae_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_dae_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_dae_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 5 of 30, val macro-F1 0.5985
+[PASS] cnn_models_matched/cnn_seed2027_dae_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_fir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_fir_log.json: checkpoint = best validation macro-F1 epoch: epoch 14 of 30, val macro-F1 0.6042
+[PASS] cnn_models_matched/cnn_seed2027_fir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_iir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_iir_log.json: checkpoint = best validation macro-F1 epoch: epoch 3 of 30, val macro-F1 0.5616
+[PASS] cnn_models_matched/cnn_seed2027_iir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_median_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_median_log.json: checkpoint = best validation macro-F1 epoch: epoch 17 of 30, val macro-F1 0.5885
+[PASS] cnn_models_matched/cnn_seed2027_median_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_unet_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_unet_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 1 of 30, val macro-F1 0.6033
+[PASS] cnn_models_matched/cnn_seed2027_unet_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_unet_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_unet_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 2 of 30, val macro-F1 0.5600
+[PASS] cnn_models_matched/cnn_seed2027_unet_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2027_wavelet_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2027_wavelet_log.json: checkpoint = best validation macro-F1 epoch: epoch 10 of 30, val macro-F1 0.6104
+[PASS] cnn_models_matched/cnn_seed2027_wavelet_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_dae_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_dae_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 18 of 30, val macro-F1 0.5679
+[PASS] cnn_models_matched/cnn_seed2028_dae_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_dae_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_dae_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 12 of 30, val macro-F1 0.6763
+[PASS] cnn_models_matched/cnn_seed2028_dae_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_fir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_fir_log.json: checkpoint = best validation macro-F1 epoch: epoch 6 of 30, val macro-F1 0.5747
+[PASS] cnn_models_matched/cnn_seed2028_fir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_iir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_iir_log.json: checkpoint = best validation macro-F1 epoch: epoch 7 of 30, val macro-F1 0.5835
+[PASS] cnn_models_matched/cnn_seed2028_iir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_median_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_median_log.json: checkpoint = best validation macro-F1 epoch: epoch 12 of 30, val macro-F1 0.6009
+[PASS] cnn_models_matched/cnn_seed2028_median_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_unet_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_unet_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 5 of 30, val macro-F1 0.5576
+[PASS] cnn_models_matched/cnn_seed2028_unet_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_unet_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_unet_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 7 of 30, val macro-F1 0.5954
+[PASS] cnn_models_matched/cnn_seed2028_unet_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2028_wavelet_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2028_wavelet_log.json: checkpoint = best validation macro-F1 epoch: epoch 13 of 30, val macro-F1 0.6512
+[PASS] cnn_models_matched/cnn_seed2028_wavelet_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_dae_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_dae_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 24 of 30, val macro-F1 0.6223
+[PASS] cnn_models_matched/cnn_seed2029_dae_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_dae_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_dae_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 2 of 30, val macro-F1 0.5292
+[PASS] cnn_models_matched/cnn_seed2029_dae_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_fir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_fir_log.json: checkpoint = best validation macro-F1 epoch: epoch 17 of 30, val macro-F1 0.6046
+[PASS] cnn_models_matched/cnn_seed2029_fir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_iir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_iir_log.json: checkpoint = best validation macro-F1 epoch: epoch 2 of 30, val macro-F1 0.5549
+[PASS] cnn_models_matched/cnn_seed2029_iir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_median_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_median_log.json: checkpoint = best validation macro-F1 epoch: epoch 10 of 30, val macro-F1 0.5454
+[PASS] cnn_models_matched/cnn_seed2029_median_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_unet_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_unet_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 8 of 30, val macro-F1 0.5666
+[PASS] cnn_models_matched/cnn_seed2029_unet_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_unet_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_unet_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 9 of 30, val macro-F1 0.5283
+[PASS] cnn_models_matched/cnn_seed2029_unet_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2029_wavelet_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2029_wavelet_log.json: checkpoint = best validation macro-F1 epoch: epoch 10 of 30, val macro-F1 0.5743
+[PASS] cnn_models_matched/cnn_seed2029_wavelet_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_dae_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_dae_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 17 of 30, val macro-F1 0.5838
+[PASS] cnn_models_matched/cnn_seed2030_dae_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_dae_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_dae_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 16 of 30, val macro-F1 0.5641
+[PASS] cnn_models_matched/cnn_seed2030_dae_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_fir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_fir_log.json: checkpoint = best validation macro-F1 epoch: epoch 7 of 30, val macro-F1 0.5910
+[PASS] cnn_models_matched/cnn_seed2030_fir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_iir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_iir_log.json: checkpoint = best validation macro-F1 epoch: epoch 10 of 30, val macro-F1 0.6122
+[PASS] cnn_models_matched/cnn_seed2030_iir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_median_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_median_log.json: checkpoint = best validation macro-F1 epoch: epoch 6 of 30, val macro-F1 0.6022
+[PASS] cnn_models_matched/cnn_seed2030_median_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_unet_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_unet_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 4 of 30, val macro-F1 0.5488
+[PASS] cnn_models_matched/cnn_seed2030_unet_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_unet_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_unet_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 4 of 30, val macro-F1 0.6331
+[PASS] cnn_models_matched/cnn_seed2030_unet_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2030_wavelet_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2030_wavelet_log.json: checkpoint = best validation macro-F1 epoch: epoch 4 of 30, val macro-F1 0.6453
+[PASS] cnn_models_matched/cnn_seed2030_wavelet_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_dae_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_dae_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 2 of 30, val macro-F1 0.5409
+[PASS] cnn_models_matched/cnn_seed2031_dae_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_dae_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_dae_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 9 of 30, val macro-F1 0.6024
+[PASS] cnn_models_matched/cnn_seed2031_dae_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_fir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_fir_log.json: checkpoint = best validation macro-F1 epoch: epoch 7 of 30, val macro-F1 0.5704
+[PASS] cnn_models_matched/cnn_seed2031_fir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_iir_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_iir_log.json: checkpoint = best validation macro-F1 epoch: epoch 12 of 30, val macro-F1 0.5398
+[PASS] cnn_models_matched/cnn_seed2031_iir_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_median_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_median_log.json: checkpoint = best validation macro-F1 epoch: epoch 14 of 30, val macro-F1 0.5419
+[PASS] cnn_models_matched/cnn_seed2031_median_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_unet_seen_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_unet_seen_log.json: checkpoint = best validation macro-F1 epoch: epoch 7 of 30, val macro-F1 0.5445
+[PASS] cnn_models_matched/cnn_seed2031_unet_seen_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_unet_unseen_em_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_unet_unseen_em_log.json: checkpoint = best validation macro-F1 epoch: epoch 3 of 30, val macro-F1 0.5632
+[PASS] cnn_models_matched/cnn_seed2031_unet_unseen_em_log.json: validation records stored in checkpoint
+[PASS] cnn_models_matched/cnn_seed2031_wavelet_log.json: class weights = n/(4 n_c)
+[PASS] cnn_models_matched/cnn_seed2031_wavelet_log.json: checkpoint = best validation macro-F1 epoch: epoch 9 of 30, val macro-F1 0.6292
+[PASS] cnn_models_matched/cnn_seed2031_wavelet_log.json: validation records stored in checkpoint
+[PASS] reproducibility: re-running v1 seed 2027 gives bit-identical weights: selected epoch 4 vs 4, val macro-F1 0.658379 vs 0.658379
+[PASS] reproducibility: identical predictions on clean DS2: 0 of 46372 beats differ
+ALL CHECKS PASSED

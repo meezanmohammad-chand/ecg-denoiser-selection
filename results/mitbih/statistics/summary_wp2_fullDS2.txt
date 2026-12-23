@@ -1,0 +1,26 @@
+WP2 full DS2: 3960 segments, 22 patient clusters, seeds [2027, 2028, 2029, 2030, 2031], beats {'N': 41305, 'S': 1713, 'V': 2993, 'F': 361}
+methods: ['IIR band-pass', 'FIR band-pass', 'Median + low-pass', 'Wavelet (db4, soft)', 'CNN-DAE [seen]', 'CNN-DAE [unseen_em]', 'U-Net 1D [seen]', 'U-Net 1D [unseen_em]']
+SNR_imp_dB vs Beat macro-F1  seed-mean: diff winner 10/16, Holm  0 (two-level  0), FDR  0 | per seed Holm [0 0 0 0 0] mean 0.0 SD 0.0
+SNR_imp_dB vs V-beat F1      seed-mean: diff winner 10/16, Holm  2 (two-level  0), FDR  2 | per seed Holm [3 7 0 7 8] mean 5.0 SD 3.4
+SNR_imp_dB vs R-peak F1      seed-mean: diff winner 12/16, Holm  8 (two-level  8), FDR 12 | per seed Holm [6 2 12 8 4] mean 6.4 SD 3.8
+     PRD_% vs Beat macro-F1  seed-mean: diff winner 10/16, Holm  0 (two-level  0), FDR  0 | per seed Holm [0 0 0 0 0] mean 0.0 SD 0.0
+     PRD_% vs V-beat F1      seed-mean: diff winner 10/16, Holm  2 (two-level  0), FDR  2 | per seed Holm [3 7 0 6 8] mean 4.8 SD 3.3
+     PRD_% vs R-peak F1      seed-mean: diff winner 12/16, Holm  8 (two-level  8), FDR 12 | per seed Holm [6 2 12 8 4] mean 6.4 SD 3.8
+pooled SNR_imp_dB Beat macro-F1  all 16 conditions  loss 0.0167 [-0.0141, 0.0390] p=0.1238 | two-level [-0.0161, 0.0426] p=0.1366
+pooled SNR_imp_dB Beat macro-F1  BW and MA (8)      loss 0.0242 [-0.0239, 0.0578] p=0.1276 | two-level [-0.0261, 0.0635] p=0.1416
+pooled SNR_imp_dB Beat macro-F1  EM and Mixed (8)   loss 0.0092 [-0.0055, 0.0205] p=0.1112 | two-level [-0.0067, 0.0224] p=0.1200
+pooled SNR_imp_dB V-beat F1      all 16 conditions  loss 0.0228 [-0.0002, 0.0515] p=0.0262 | two-level [-0.0066, 0.0530] p=0.0490
+pooled SNR_imp_dB V-beat F1      BW and MA (8)      loss 0.0329 [0.0033, 0.0785] p=0.0138 | two-level [-0.0074, 0.0812] p=0.0442
+pooled SNR_imp_dB V-beat F1      EM and Mixed (8)   loss 0.0127 [-0.0049, 0.0276] p=0.0702 | two-level [-0.0073, 0.0281] p=0.0786
+pooled SNR_imp_dB R-peak F1      all 16 conditions  loss 0.0030 [0.0008, 0.0062] p=0.0004 | two-level [0.0005, 0.0066] p=0.0040
+pooled SNR_imp_dB R-peak F1      BW and MA (8)      loss 0.0023 [0.0005, 0.0051] p=0.0004 | two-level [0.0004, 0.0051] p=0.0004
+pooled SNR_imp_dB R-peak F1      EM and Mixed (8)   loss 0.0037 [0.0008, 0.0075] p=0.0020 | two-level [0.0001, 0.0085] p=0.0228
+pooled      PRD_% Beat macro-F1  all 16 conditions  loss 0.0167 [-0.0141, 0.0390] p=0.1238 | two-level [-0.0161, 0.0426] p=0.1366
+pooled      PRD_% Beat macro-F1  BW and MA (8)      loss 0.0242 [-0.0239, 0.0578] p=0.1276 | two-level [-0.0261, 0.0635] p=0.1416
+pooled      PRD_% Beat macro-F1  EM and Mixed (8)   loss 0.0092 [-0.0055, 0.0205] p=0.1112 | two-level [-0.0067, 0.0224] p=0.1200
+pooled      PRD_% V-beat F1      all 16 conditions  loss 0.0228 [-0.0002, 0.0515] p=0.0262 | two-level [-0.0066, 0.0530] p=0.0490
+pooled      PRD_% V-beat F1      BW and MA (8)      loss 0.0329 [0.0033, 0.0785] p=0.0138 | two-level [-0.0074, 0.0812] p=0.0442
+pooled      PRD_% V-beat F1      EM and Mixed (8)   loss 0.0127 [-0.0049, 0.0276] p=0.0702 | two-level [-0.0073, 0.0281] p=0.0786
+pooled      PRD_% R-peak F1      all 16 conditions  loss 0.0030 [0.0008, 0.0062] p=0.0004 | two-level [0.0005, 0.0066] p=0.0040
+pooled      PRD_% R-peak F1      BW and MA (8)      loss 0.0023 [0.0005, 0.0051] p=0.0004 | two-level [0.0004, 0.0051] p=0.0004
+pooled      PRD_% R-peak F1      EM and Mixed (8)   loss 0.0037 [0.0008, 0.0075] p=0.0020 | two-level [0.0001, 0.0085] p=0.0228

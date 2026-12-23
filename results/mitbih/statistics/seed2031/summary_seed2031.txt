@@ -1,0 +1,25 @@
+[seed2031] segments 3960, patient clusters 22, excluded records none
+SNR_imp_dB vs Rpeak_F1    : different winner 12/16 | segment-boot sig 11 | cluster unadj 10 | Holm  4 | FDR 10
+SNR_imp_dB vs Beat_macroF1: different winner 12/16 | segment-boot sig 10 | cluster unadj  0 | Holm  0 | FDR  0
+SNR_imp_dB vs Beat_F1_V   : different winner 11/16 | segment-boot sig 11 | cluster unadj 11 | Holm  8 | FDR 11
+     PRD_% vs Rpeak_F1    : different winner 12/16 | segment-boot sig 11 | cluster unadj 10 | Holm  4 | FDR 10
+     PRD_% vs Beat_macroF1: different winner 12/16 | segment-boot sig 10 | cluster unadj  0 | Holm  0 | FDR  0
+     PRD_% vs Beat_F1_V   : different winner 11/16 | segment-boot sig 11 | cluster unadj 11 | Holm  8 | FDR 11
+pooled SNR_imp_dB Rpeak_F1     all 16 conditions  loss 0.0028 [0.0000, 0.0074] p=0.0240
+pooled SNR_imp_dB Rpeak_F1     BW and MA (8)      loss 0.0033 [0.0002, 0.0089] p=0.0116
+pooled SNR_imp_dB Rpeak_F1     EM and Mixed (8)   loss 0.0022 [-0.0006, 0.0063] p=0.0806
+pooled SNR_imp_dB Beat_macroF1 all 16 conditions  loss 0.0080 [-0.0170, 0.0226] p=0.2182
+pooled SNR_imp_dB Beat_macroF1 BW and MA (8)      loss 0.0110 [-0.0245, 0.0318] p=0.1524
+pooled SNR_imp_dB Beat_macroF1 EM and Mixed (8)   loss 0.0050 [-0.0158, 0.0169] p=0.3761
+pooled SNR_imp_dB Beat_F1_V    all 16 conditions  loss 0.0221 [0.0090, 0.0552] p=0.0002
+pooled SNR_imp_dB Beat_F1_V    BW and MA (8)      loss 0.0333 [0.0139, 0.0817] p=0.0002
+pooled SNR_imp_dB Beat_F1_V    EM and Mixed (8)   loss 0.0109 [0.0036, 0.0301] p=0.0002
+pooled      PRD_% Rpeak_F1     all 16 conditions  loss 0.0028 [0.0000, 0.0074] p=0.0240
+pooled      PRD_% Rpeak_F1     BW and MA (8)      loss 0.0033 [0.0002, 0.0089] p=0.0116
+pooled      PRD_% Rpeak_F1     EM and Mixed (8)   loss 0.0022 [-0.0006, 0.0063] p=0.0806
+pooled      PRD_% Beat_macroF1 all 16 conditions  loss 0.0080 [-0.0170, 0.0226] p=0.2182
+pooled      PRD_% Beat_macroF1 BW and MA (8)      loss 0.0110 [-0.0245, 0.0318] p=0.1524
+pooled      PRD_% Beat_macroF1 EM and Mixed (8)   loss 0.0050 [-0.0158, 0.0169] p=0.3761
+pooled      PRD_% Beat_F1_V    all 16 conditions  loss 0.0221 [0.0090, 0.0552] p=0.0002
+pooled      PRD_% Beat_F1_V    BW and MA (8)      loss 0.0333 [0.0139, 0.0817] p=0.0002
+pooled      PRD_% Beat_F1_V    EM and Mixed (8)   loss 0.0109 [0.0036, 0.0301] p=0.0002

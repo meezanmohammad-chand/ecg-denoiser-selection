@@ -1,0 +1,19 @@
+WP3 full DS2: 3960 segments, 22 clusters, denoiser seeds [2027, 2028, 2029, 2030, 2031], CNN seeds [2027, 2028, 2029]; methods ['IIR band-pass', 'FIR band-pass', 'Median + low-pass', 'Wavelet (db4, soft)', 'CNN-DAE [seen]', 'CNN-DAE [unseen_em]', 'U-Net 1D [seen]', 'U-Net 1D [unseen_em]']
+SNR_imp_dB vs Beat macro-F1  diff winner 10/16 | Holm principal  3 | patient-only  8 | FDR principal  6 | per CNN seed (two-level) [9, 2, 6] (patient-only) [9, 4, 10] | mean loss over diff-winner conds 0.0709, split-half 0.0494
+SNR_imp_dB vs V-beat F1      diff winner 10/16 | Holm principal  2 | patient-only  8 | FDR principal  3 | per CNN seed (two-level) [8, 2, 10] (patient-only) [9, 2, 10] | mean loss over diff-winner conds 0.1005, split-half 0.0768
+     PRD_% vs Beat macro-F1  diff winner 10/16 | Holm principal  3 | patient-only  8 | FDR principal  6 | per CNN seed (two-level) [9, 2, 6] (patient-only) [9, 4, 10] | mean loss over diff-winner conds 0.0709, split-half 0.0494
+     PRD_% vs V-beat F1      diff winner 10/16 | Holm principal  2 | patient-only  8 | FDR principal  3 | per CNN seed (two-level) [8, 2, 10] (patient-only) [9, 2, 10] | mean loss over diff-winner conds 0.1005, split-half 0.0768
+pooled SNR_imp_dB Beat macro-F1  all 16 conditions  loss 0.0443 principal [0.0065, 0.0795] p=0.0028 | patient [0.0096, 0.0698] p=0.0002
+pooled SNR_imp_dB Beat macro-F1  BW and MA (8)      loss 0.0735 principal [0.0111, 0.1301] p=0.0010 | patient [0.0153, 0.1159] p=0.0002
+pooled SNR_imp_dB Beat macro-F1  EM and Mixed (8)   loss 0.0152 principal [0.0008, 0.0294] p=0.0188 | patient [0.0033, 0.0242] p=0.0002
+pooled SNR_imp_dB V-beat F1      all 16 conditions  loss 0.0628 principal [0.0082, 0.1066] p=0.0114 | patient [0.0253, 0.0962] p=0.0002
+pooled SNR_imp_dB V-beat F1      BW and MA (8)      loss 0.1036 principal [0.0148, 0.1768] p=0.0102 | patient [0.0400, 0.1596] p=0.0002
+pooled SNR_imp_dB V-beat F1      EM and Mixed (8)   loss 0.0221 principal [0.0004, 0.0413] p=0.0236 | patient [0.0082, 0.0348] p=0.0002
+pooled      PRD_% Beat macro-F1  all 16 conditions  loss 0.0443 principal [0.0065, 0.0795] p=0.0028 | patient [0.0096, 0.0698] p=0.0002
+pooled      PRD_% Beat macro-F1  BW and MA (8)      loss 0.0735 principal [0.0111, 0.1301] p=0.0010 | patient [0.0153, 0.1159] p=0.0002
+pooled      PRD_% Beat macro-F1  EM and Mixed (8)   loss 0.0152 principal [0.0008, 0.0294] p=0.0188 | patient [0.0033, 0.0242] p=0.0002
+pooled      PRD_% V-beat F1      all 16 conditions  loss 0.0628 principal [0.0082, 0.1066] p=0.0114 | patient [0.0253, 0.0962] p=0.0002
+pooled      PRD_% V-beat F1      BW and MA (8)      loss 0.1036 principal [0.0148, 0.1768] p=0.0102 | patient [0.0400, 0.1596] p=0.0002
+pooled      PRD_% V-beat F1      EM and Mixed (8)   loss 0.0221 principal [0.0004, 0.0413] p=0.0236 | patient [0.0082, 0.0348] p=0.0002
+RF vs CNN Beat macro-F1: same task winner 16/16, CNN diff winner 10, RF diff winner 10, median Kendall tau 0.64
+RF vs CNN V-beat F1: same task winner 10/16, CNN diff winner 10, RF diff winner 10, median Kendall tau 0.50
